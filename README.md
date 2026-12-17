@@ -160,9 +160,6 @@ Once Tomcat has started and deployed the WAR, open the application in a browser 
 | Registration | `http://localhost:8081/SmartWebPortal/register.html` |
 
 ## Configuration Notes
-
-- Port `8081` is used for Tomcat because port `8080` is occupied by Jenkins.
-- The database connection uses MySQL on port `3306` by default.
 - The connection URL, user, and password can be supplied through `DB_URL`, `DB_USER`, and `DB_PASSWORD`.
 - The servlet API is provided by Tomcat; it is not packaged as an application dependency.
 - Do not store real credentials in source control.
